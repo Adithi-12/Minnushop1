@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fdf6f9;
+}
+
+/* NAVBAR */
+nav {
+    background: linear-gradient(to right, #8e44ad, #c0392b);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #4a235a;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    color: #8e44ad;
+    margin: 40px 0 20px;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* ITEM CARD */
+.item {
+    background: white;
+    width: 220px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TEXT BELOW IMAGE */
+.dress-name {
+    font-weight: bold;
+    color: #8e44ad;
+    margin-top: 10px;
+}
+
+.dress-desc {
+    font-size: 14px;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
